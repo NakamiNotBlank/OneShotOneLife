@@ -1,0 +1,19 @@
+{
+  "proxyErrorLogs": true,
+  "inferLogTypes": true,
+  "autoDiscovery": true,
+  "autoDiscoverySearchDepth": 2,
+  "watchScope": "location",
+  "logFilter": [
+    "info",
+    "warn",
+    "error"
+  ],
+  "fileLogs": {
+    "enabled": false,
+    "outputFile": "love2d.log",
+    "logLines": 1000,
+    "sessionClear": false,
+    "reloadClear": false
+  }
+}
